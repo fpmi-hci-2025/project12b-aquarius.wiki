@@ -1,8 +1,6 @@
 [Home](https://github.com/fpmi-hci-2025/project12b-aquarius/wiki)    
-[Функциональные требования](https://github.com/fpmi-hci-2025/project12b-aquarius/wiki/Functional-requirements)
-  
+[Функциональные требования](https://github.com/fpmi-hci-2025/project12b-aquarius/wiki/Functional-requirements) 
 [Спецификация](https://github.com/fpmi-hci-2025/project12b-aquarius/wiki/Specification)
- 
 [Дизайн проекта](https://github.com/fpmi-hci-2025/project12b-aquarius/wiki/Project-Presentation) 
 [Диаграмма файлов приложения](https://github.com/fpmi-hci-2025/project12b-aquarius/wiki/File-diagram)   
 [Схема базы данных](https://github.com/fpmi-hci-2025/project12b-aquarius/wiki/Database-scheme)          

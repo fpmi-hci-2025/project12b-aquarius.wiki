@@ -10,4 +10,4 @@
 
 # Схема базы данных
 
-![Схема базы данных](?raw=true)
+![Схема базы данных](https://github.com/fpmi-hci-2025/project12b-aquarius/blob/9b9d24d7675cc7bbbcd9e7621496ff6be6426d8d/img/bookstore%20-%20public.png?raw=true)

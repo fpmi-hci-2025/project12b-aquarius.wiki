@@ -9,3 +9,5 @@
 [Тестирование](https://github.com/fpmi-hci-2025/project12b-aquarius/wiki/Testing)    
 
 # Схема базы данных
+
+![Схема базы данных](?raw=true)
